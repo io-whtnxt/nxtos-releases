@@ -1,10 +1,10 @@
 {
   "latest": {
-    "version": "0.5.3",
-    "url": "https://github.com/io-whtnxt/nxtos-releases/releases/download/v0.5.3/NxtOS-0.5.3.dmg",
-    "sha256": "85a1b62dca19c216de491253dc45ac4cde1564ab15dc61c2e7c2d0782dc63f1d",
-    "size": 280910437,
-    "notes": "https://github.com/io-whtnxt/nxtos-releases/releases/tag/v0.5.3",
-    "publishedAt": "2026-11-28T01:58:11Z"
+    "version": "0.6.0",
+    "url": "https://github.com/io-whtnxt/nxtos-releases/releases/download/v0.6.0/NxtOS-0.6.0.dmg",
+    "sha256": "fb2683a2a2a454ed3c489472349141a592b618c5e86afe3b6163acac11a13df6",
+    "size": 91347037,
+    "notes": "https://github.com/io-whtnxt/nxtos-releases/releases/tag/v0.6.0",
+    "publishedAt": "2026-12-08T13:32:17Z"
   }
 }

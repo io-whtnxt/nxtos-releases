@@ -1,16 +1,16 @@
 {
-  "version": "0.5.3",
-  "notes": "Release notes: https://github.com/io-whtnxt/nxtos-releases/releases/tag/v0.5.3",
-  "notes_url": "https://github.com/io-whtnxt/nxtos-releases/releases/tag/v0.5.3",
-  "pub_date": "2026-11-28T01:58:11Z",
+  "version": "0.6.0",
+  "notes": "Release notes: https://github.com/io-whtnxt/nxtos-releases/releases/tag/v0.6.0",
+  "notes_url": "https://github.com/io-whtnxt/nxtos-releases/releases/tag/v0.6.0",
+  "pub_date": "2026-12-08T13:32:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRemJjR3ZnSzl3S3RWL0tzRTU5bHZBbE9tdEdLOVYwU3pRbzFyREllREdscVhlU1ZGTEsrNWR2YWh4dEt0UGNaN091czhwcFVjdXVTK3ZGalRDK1lrWHJqdm9Ob1pjQWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODI5NzA4CWZpbGU6Tnh0T1MuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zCnJXT2ZKd1A0TGk4MWtVWUd5RzZ6bEw2YTZSZE5qYksyazhsdlRISlFjbWFTTFFxdUVmU0RlTlNNMGticTBDcEliYXNpNFFQRzY0KzZwZldua1pkQ0RBPT0K",
-      "url": "https://github.com/io-whtnxt/nxtos-releases/releases/download/v0.5.3/NxtOS-0.5.3.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRemJjR3ZnSzl3S2dBVGxGSWJMSDZWdXVLemRKQTNwdEE4MFBuUUFpck8vblltRkl3b2cwU1NrZXdwV3pqRDNaQ0duMjR4K2U5azZ3UVJDQ0RDK3J1UTJVWFBmdzFHUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1NzQyCWZpbGU6Tnh0T1MuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wCnVFTnhCQ0NraVV1OE9abjdYVzhBNEpYbUxYOE9mTFdrT0xUdzlDNHZyYWg4TTBIMEdrQXd3OGZRbHVXMGhjcUIxTW55R2hyTXJPc1laUWtPUGtZVENBPT0K",
+      "url": "https://github.com/io-whtnxt/nxtos-releases/releases/download/v0.6.0/NxtOS-0.6.0.app.tar.gz"
     },
     "macos-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRemJjR3ZnSzl3S3RWL0tzRTU5bHZBbE9tdEdLOVYwU3pRbzFyREllREdscVhlU1ZGTEsrNWR2YWh4dEt0UGNaN091czhwcFVjdXVTK3ZGalRDK1lrWHJqdm9Ob1pjQWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODI5NzA4CWZpbGU6Tnh0T1MuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zCnJXT2ZKd1A0TGk4MWtVWUd5RzZ6bEw2YTZSZE5qYksyazhsdlRISlFjbWFTTFFxdUVmU0RlTlNNMGticTBDcEliYXNpNFFQRzY0KzZwZldua1pkQ0RBPT0K",
-      "url": "https://github.com/io-whtnxt/nxtos-releases/releases/download/v0.5.3/NxtOS-0.5.3.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRemJjR3ZnSzl3S2dBVGxGSWJMSDZWdXVLemRKQTNwdEE4MFBuUUFpck8vblltRkl3b2cwU1NrZXdwV3pqRDNaQ0duMjR4K2U5azZ3UVJDQ0RDK3J1UTJVWFBmdzFHUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1NzQyCWZpbGU6Tnh0T1MuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wCnVFTnhCQ0NraVV1OE9abjdYVzhBNEpYbUxYOE9mTFdrT0xUdzlDNHZyYWg4TTBIMEdrQXd3OGZRbHVXMGhjcUIxTW55R2hyTXJPc1laUWtPUGtZVENBPT0K",
+      "url": "https://github.com/io-whtnxt/nxtos-releases/releases/download/v0.6.0/NxtOS-0.6.0.app.tar.gz"
     }
   }
 }
